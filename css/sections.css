@@ -768,7 +768,7 @@
 
   /* Single wide showcase image (desktop apps) */
   .shot-wide { margin: 0; padding: clamp(.5rem, 2vw, 1rem); border-radius: var(--radius-sm); background: var(--surface-2); }
-  .shot-wide img { display: block; width: 100%; height: auto; aspect-ratio: 1600 / 840; border-radius: calc(var(--radius-sm) - 4px); }
+  .shot-wide img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; border-radius: calc(var(--radius-sm) - 4px); }
   .shot-wide figcaption { margin-top: .5rem; text-align: center; font-size: .75rem; color: var(--muted); }
 
   /* ===================== Toast ===================== */
